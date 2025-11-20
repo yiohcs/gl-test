@@ -1,0 +1,19 @@
+server:
+  port: 3010
+
+spring:
+  application:
+    name: gl-test
+
+gitlab:
+  url: ${GITLAB_URL:https://gitlab.com}
+  access-token: ${GITLAB_ACCESS_TOKEN:glpat-REPMpOeVedzfUKmBa4Vdzm86MQp1Oml3M3hrCw.01.120ssnn9l}
+
+api:
+  prefix: /api/v4
+
+logging:
+  level:
+    root: INFO
+    com.example.gltest: DEBUG
+
